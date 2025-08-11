@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/github-user-finder/static/css/main.c7da5431.css",
+    "main.js": "/github-user-finder/static/js/main.9a12233d.js",
+    "static/js/453.51fd8f05.chunk.js": "/github-user-finder/static/js/453.51fd8f05.chunk.js",
+    "index.html": "/github-user-finder/index.html",
+    "main.c7da5431.css.map": "/github-user-finder/static/css/main.c7da5431.css.map",
+    "main.9a12233d.js.map": "/github-user-finder/static/js/main.9a12233d.js.map",
+    "453.51fd8f05.chunk.js.map": "/github-user-finder/static/js/453.51fd8f05.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.c7da5431.css",
+    "static/js/main.9a12233d.js"
+  ]
+}
